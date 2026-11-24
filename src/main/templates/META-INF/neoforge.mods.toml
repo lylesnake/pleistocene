@@ -42,10 +42,10 @@ logoFile="icon.png" #optional
 #credits="" #optional
 
 # A text field displayed in the mod UI
-authors="${mod_authors}" #optional
+mod_authors="${mod_authors}" #optional
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''${mod_description}'''
+mod_description='''${mod_description}'''
 
 # The coremods config file path is not configurable and is always loaded from META-INF/coremods.json
 
@@ -81,7 +81,7 @@ description='''${mod_description}'''
 [[dependencies.${mod_id}]]
 modId="ceramicbucket"
 type="required"
-versionRange="${ceramicbucket_version_range}"
+versionRange="${ceramicbucket_version}"
 referralUrl="https://modrinth.com/mod/ceramic-bucket"
 ordering="AFTER"
 side="BOTH"
@@ -89,7 +89,7 @@ side="BOTH"
 [[dependencies.${mod_id}]]
 modId="geckolib"
 type="required"
-versionRange="${geckolib_version_range}"
+versionRange="${geckolib_version}"
 referralUrl="https://modrinth.com/mod/geckolib"
 ordering="AFTER"
 side="BOTH"

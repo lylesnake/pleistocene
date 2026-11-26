@@ -22,5 +22,9 @@ eclipse
 run
 runs
 run-data
+.vscode
+gradle
+github
 
 repo
+.vscode/settings.json

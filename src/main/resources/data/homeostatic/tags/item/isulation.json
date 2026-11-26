@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pleistocene:wolf_fur",
+      "required": false
+    },
+    {
+      "id": "pleistocene:polar_bear_fur",
+      "required": false
+    },
+    {
+      "id": "pleistocene:fox_fur",
+      "required": false
+    },
+    {
+      "id": "pleistocene:processed_fur",
+      "required": false
+    },
+    {
+      "id": "pleistocene:mammoth_fur",
+      "required": false
+    }
+  ]
+}

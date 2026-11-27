@@ -98,7 +98,9 @@ public class ModCreativeModeTabs {
 
                         // ANIMALS
                         output.accept(ModItems.MAMMOTH_SPAWN_EGG);
-
+                        
+                        // BEDS
+                        output.accept(ModItems.FUR_BED_ITEM);
 
                     }).build());
     public static void register(IEventBus eventBus) {

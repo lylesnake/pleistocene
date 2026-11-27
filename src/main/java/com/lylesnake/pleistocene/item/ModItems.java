@@ -1,9 +1,13 @@
 package com.lylesnake.pleistocene.item;
 
 import com.lylesnake.pleistocene.Pleistocene;
+import com.lylesnake.pleistocene.block.ModBlocks;
 import com.lylesnake.pleistocene.entity.ModEntities;
+
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.world.item.BedItem;
 import net.minecraft.world.item.*;
+
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.DeferredSpawnEggItem;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -39,6 +43,10 @@ public class ModItems {
 
     public static final DeferredItem<Item> MAMMOTH_FUR = ITEMS.register("mammoth_fur",
             () -> new Item(new Item.Properties()));
+
+    // Beds
+    public static final DeferredItem<BedItem> FUR_BED_ITEM = ITEMS.register("fur_bed",
+            () -> new BedItem(ModBlocks.FUR_BED.get(), new Item.Properties()));
 
     // Tools Ingredients
     public static final DeferredItem<Item> KNAPPED_FLINT = ITEMS.register("knapped_flint",
@@ -183,6 +191,8 @@ public class ModItems {
     public static final DeferredItem<ArmorItem> OBSIDIAN_BOOTS = ITEMS.register("obsidian_boots",
             () -> new ArmorItem(ModArmorMaterials.OBSIDIAN_ARMOR_MATERIAL, ArmorItem.Type.BOOTS,
                     new Item.Properties().fireResistant().durability(ArmorItem.Type.BOOTS.getDurability(37))));
+    
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

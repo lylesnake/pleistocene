@@ -4,14 +4,21 @@ import com.lylesnake.pleistocene.Pleistocene;
 import com.lylesnake.pleistocene.block.entity.pedestal.PedestalBlock;
 import com.lylesnake.pleistocene.block.entity.choppingblock.ChoppingBlock;
 import com.lylesnake.pleistocene.block.entity.dryingrack.DryingRackBlock;
+import com.lylesnake.pleistocene.block.entity.furbed.FurBedBlock;
 import com.lylesnake.pleistocene.item.ModItems;
+import com.lylesnake.pleistocene.sound.ModSounds;
+
+import net.minecraft.world.item.BedItem;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
+import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
@@ -45,6 +52,16 @@ public class ModBlocks {
                     .strength(1.0f, 1f)
                     .sound(SoundType.WOOD)
                     .noOcclusion()));
+
+    public static final DeferredBlock<Block> FUR_BED = BLOCKS.register("fur_bed",
+    // this block needs a special bed item, so this cannot use the generic registerBlock helper
+            () -> new FurBedBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .sound(SoundType.WOOL)
+                    .strength(0.2F)
+                    .noOcclusion()
+                    .ignitedByLava()
+                    .pushReaction(PushReaction.DESTROY)));
 
     // registration
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {

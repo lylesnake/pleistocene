@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.boots_with_the_fur.desc"
+      "translate": "pleistocene.advancement.obtain_fur_boots.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:fur_boots"
     },
     "title": {
-      "translate": "pleistocene.advancement.boots_with_the_fur"
+      "translate": "pleistocene.advancement.obtain_fur_boots"
     }
   },
   "requirements": [

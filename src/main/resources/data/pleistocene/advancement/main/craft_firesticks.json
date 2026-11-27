@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.two_sticks.desc"
+      "translate": "pleistocene.advancement.craft_firesticks.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:fire_sticks"
     },
     "title": {
-      "translate": "pleistocene.advancement.two_sticks"
+      "translate": "pleistocene.advancement.craft_firesticks"
     }
   },
   "requirements": [

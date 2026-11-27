@@ -44,7 +44,7 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.spooky_scary.desc"
+      "translate": "pleistocene.advancement.has_all_imbued_armor.desc"
     },
     "frame": "goal",
     "hidden": true,
@@ -53,7 +53,7 @@
       "id": "pleistocene:imbued_hood"
     },
     "title": {
-      "translate": "pleistocene.advancement.spooky_scary"
+      "translate": "pleistocene.advancement.has_all_imbued_armor"
     }
   },
   "requirements": [

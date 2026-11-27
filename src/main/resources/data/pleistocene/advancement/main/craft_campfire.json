@@ -21,7 +21,7 @@
       "id": "pleistocene:campfire_unlit"
     },
     "title": {
-      "translate": "pleistocene.advancement.hearth"
+      "translate": "pleistocene.advancement.craft_campfire"
     }
   },
   "requirements": [

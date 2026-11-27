@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.been_feeling_dry.desc"
+      "translate": "pleistocene.advancement.craft_drying_rack.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:drying_rack"
     },
     "title": {
-      "translate": "pleistocene.advancement.been_feeling_dry"
+      "translate": "pleistocene.advancement.craft_drying_rack"
     }
   },
   "requirements": [

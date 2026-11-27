@@ -1,7 +1,6 @@
 package com.lylesnake.pleistocene.event;
 
 import com.lylesnake.pleistocene.Pleistocene;
-import net.minecraft.advancements.Advancement;
 import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.advancements.AdvancementProgress;
 import net.minecraft.resources.ResourceLocation;

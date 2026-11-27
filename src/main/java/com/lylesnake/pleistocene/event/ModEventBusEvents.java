@@ -24,7 +24,5 @@ public class ModEventBusEvents {
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Animal::checkAnimalSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.REPLACE);
-
-
     }
 }

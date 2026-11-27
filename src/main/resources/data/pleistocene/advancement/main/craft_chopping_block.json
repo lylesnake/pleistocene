@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.chop_chop.desc"
+      "translate": "pleistocene.advancement.craft_chopping_block.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:chopping_block"
     },
     "title": {
-      "translate": "pleistocene.advancement.chop_chop"
+      "translate": "pleistocene.advancement.craft_chopping_block"
     }
   },
   "requirements": [

@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.so_fluffy.desc"
+      "translate": "pleistocene.advancement.process_fur.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:processed_fur"
     },
     "title": {
-      "translate": "pleistocene.advancement.so_fluffy"
+      "translate": "pleistocene.advancement.process_fur"
     }
   },
   "requirements": [

@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.forged_in_lava.desc"
+      "translate": "pleistocene.advancement.smelt_obsidian.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:obsidian_shard"
     },
     "title": {
-      "translate": "pleistocene.advancement.forged_in_lava"
+      "translate": "pleistocene.advancement.smelt_obsidian"
     }
   },
   "requirements": [

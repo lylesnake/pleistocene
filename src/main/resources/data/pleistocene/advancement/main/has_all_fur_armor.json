@@ -34,7 +34,7 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.are_you_a_furry.desc"
+      "translate": "pleistocene.advancement.has_all_fur_armor.desc"
     },
     "frame": "goal",
     "hidden": true,

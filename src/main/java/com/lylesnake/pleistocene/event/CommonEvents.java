@@ -47,6 +47,8 @@ public class CommonEvents {
             event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
         } if (type == EntityType.WARDEN && Config.DISABLE_WARDEN.get()) {
             event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
+        } if (type == EntityType.SLIME && Config.DISABLE_SLIME.get()) {
+            event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
         }
 
         // SPIDERS
@@ -103,6 +105,8 @@ public class CommonEvents {
         } if (type == EntityType.ENDERMAN && Config.DISABLE_ENDERMEN.get()) {
             event.setResult(MobSpawnEvent.SpawnPlacementCheck.Result.FAIL);
         } if (type == EntityType.WARDEN && Config.DISABLE_WARDEN.get()) {
+            event.setResult(MobSpawnEvent.SpawnPlacementCheck.Result.FAIL);
+        } if (type == EntityType.SLIME && Config.DISABLE_SLIME.get()) {
             event.setResult(MobSpawnEvent.SpawnPlacementCheck.Result.FAIL);
         }
 

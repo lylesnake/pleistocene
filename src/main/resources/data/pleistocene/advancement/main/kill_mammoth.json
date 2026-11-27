@@ -18,7 +18,7 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.mammoth_hunter.desc"
+      "translate": "pleistocene.advancement.kill_mammoth.desc"
     },
     "frame": "challenge",
     "hidden": true,
@@ -27,7 +27,7 @@
       "id": "pleistocene:flint_sword"
     },
     "title": {
-      "translate": "pleistocene.advancement.mammoth_hunter"
+      "translate": "pleistocene.advancement.kill_mammoth"
     }
   },
   "requirements": [

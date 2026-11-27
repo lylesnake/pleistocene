@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.not_vegan.desc"
+      "translate": "pleistocene.advancement.obtain_leather.desc"
     },
     "icon": {
       "count": 1,
       "id": "minecraft:leather"
     },
     "title": {
-      "translate": "pleistocene.advancement.not_vegan"
+      "translate": "pleistocene.advancement.obtain_leather"
     }
   },
   "requirements": [

@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.tarzan.desc"
+      "translate": "pleistocene.advancement.craft_hide_loincloth.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:hide_loincloth"
     },
     "title": {
-      "translate": "pleistocene.advancement.tarzan"
+      "translate": "pleistocene.advancement.craft_hide_loincloth"
     }
   },
   "requirements": [

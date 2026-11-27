@@ -104,14 +104,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.walk_the_plank.desc"
+      "translate": "pleistocene.advancement.get_planks.desc"
     },
     "icon": {
       "count": 1,
       "id": "minecraft:oak_planks"
     },
     "title": {
-      "translate": "pleistocene.advancement.walk_the_plank"
+      "translate": "pleistocene.advancement.get_planks"
     }
   },
   "requirements": [

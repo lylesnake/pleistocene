@@ -44,21 +44,27 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.ice_age_fashionista.desc"
+      "translate": "pleistocene.advancement.has_all_leather_armor.desc"
     },
     "icon": {
       "count": 1,
       "id": "minecraft:leather_boots"
     },
     "title": {
-      "translate": "pleistocene.advancement.ice_age_fashionista"
+      "translate": "pleistocene.advancement.has_all_leather_armor"
     }
   },
   "requirements": [
     [
-      "leather_helmet",
-      "leather_chestplate",
-      "leather_leggings",
+      "leather_helmet"
+    ],
+    [
+      "leather_chestplate"
+    ],
+    [
+      "leather_leggings"
+    ],
+    [
       "leather_boots"
     ]
   ],

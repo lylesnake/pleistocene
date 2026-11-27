@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.pleasing_the_gods.desc"
+      "translate": "pleistocene.advancement.craft_imbued_bone.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:imbued_bone"
     },
     "title": {
-      "translate": "pleistocene.advancement.pleasing_the_gods"
+      "translate": "pleistocene.advancement.craft_imbued_bone"
     }
   },
   "requirements": [

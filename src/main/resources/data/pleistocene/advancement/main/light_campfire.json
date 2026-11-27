@@ -12,14 +12,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.we_lit_the_fire.desc"
+      "translate": "pleistocene.advancement.light_campfire.desc"
     },
     "icon": {
       "count": 1,
       "id": "minecraft:campfire"
     },
     "title": {
-      "translate": "pleistocene.advancement.we_lit_the_fire"
+      "translate": "pleistocene.advancement.light_campfire"
     }
   },
   "requirements": [

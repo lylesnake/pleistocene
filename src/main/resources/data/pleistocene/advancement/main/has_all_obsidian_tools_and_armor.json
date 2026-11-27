@@ -94,7 +94,7 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.obsidian_obsession.desc"
+      "translate": "pleistocene.advancement.has_all_obsidian_tools_and_armor.desc"
     },
     "frame": "challenge",
     "hidden": true,
@@ -103,7 +103,7 @@
       "id": "pleistocene:obsidian_pickaxe"
     },
     "title": {
-      "translate": "pleistocene.advancement.obsidian_obsession"
+      "translate": "pleistocene.advancement.has_all_obsidian_tools_and_armor"
     }
   },
   "requirements": [

@@ -32,6 +32,9 @@ public class Config {
     public static final ModConfigSpec.BooleanValue DISABLE_WARDEN = BUILDER
             .comment("Disable Warden natural spawning")
             .define("disableWarden", true);
+    public static final ModConfigSpec.BooleanValue DISABLE_SLIME = BUILDER
+            .comment("Disable Slime natural spawning")
+            .define("disableSlime", true);
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

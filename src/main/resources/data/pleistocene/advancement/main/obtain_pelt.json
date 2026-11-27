@@ -44,14 +44,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.nice_fur.desc"
+      "translate": "pleistocene.advancement.obtain_peltdesc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:wolf_fur"
     },
     "title": {
-      "translate": "pleistocene.advancement.nice_fur"
+      "translate": "pleistocene.advancement.obtain_pelt"
     }
   },
   "requirements": [

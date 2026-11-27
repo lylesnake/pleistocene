@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.waste_not_want_not.desc"
+      "translate": "pleistocene.advancement.knap_bone.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:knapped_bone"
     },
     "title": {
-      "translate": "pleistocene.advancement.waste_not_want_not"
+      "translate": "pleistocene.advancement.knap_bone"
     }
   },
   "requirements": [

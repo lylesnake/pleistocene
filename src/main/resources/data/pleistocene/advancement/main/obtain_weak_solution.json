@@ -14,14 +14,14 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.ancient_chemist.desc"
+      "translate": "pleistocene.advancement.obtain_weak_solution.desc"
     },
     "icon": {
       "count": 1,
       "id": "pleistocene:weak_solution"
     },
     "title": {
-      "translate": "pleistocene.advancement.ancient_chemist"
+      "translate": "pleistocene.advancement.obtain_weak_solution"
     }
   },
   "requirements": [

@@ -54,7 +54,7 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.reaper.desc"
+      "translate": "pleistocene.advancement.has_all_bone_tools.desc"
     },
     "frame": "goal",
     "hidden": true,
@@ -63,7 +63,7 @@
       "id": "pleistocene:bone_sword"
     },
     "title": {
-      "translate": "pleistocene.advancement.reaper"
+      "translate": "pleistocene.advancement.has_all_bone_tools"
     }
   },
   "requirements": [

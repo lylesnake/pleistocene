@@ -7,7 +7,7 @@
   },
   "display": {
     "description": {
-      "translate":
+      "translate": "pleistocene.advancement.die_by_freezing"
     },
     "hidden": true,
     "icon": {
@@ -15,7 +15,7 @@
       "id": "minecraft:snow_block"
     },
     "title": {
-      "translate": "pleistocene.advancement.otzi_the_iceman"
+      "translate": "pleistocene.advancement.die_by_freezing"
     }
   },
   "requirements": [

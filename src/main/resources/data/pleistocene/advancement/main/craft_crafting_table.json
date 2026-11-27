@@ -14,7 +14,7 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.crafting_time.desc"
+      "translate": "pleistocene.advancement.craft_crafting_table.desc"
     },
     "frame": "goal",
     "icon": {
@@ -22,7 +22,7 @@
       "id": "minecraft:crafting_table"
     },
     "title": {
-      "translate": "pleistocene.advancement.crafting_time"
+      "translate": "pleistocene.advancement.craft_crafting_table"
     }
   },
   "requirements": [

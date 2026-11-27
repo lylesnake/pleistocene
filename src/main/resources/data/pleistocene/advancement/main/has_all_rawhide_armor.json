@@ -34,7 +34,7 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.one_with_nature.desc"
+      "translate": "pleistocene.advancement.has_all_rawhide_armor.desc"
     },
     "frame": "goal",
     "hidden": true,
@@ -43,7 +43,7 @@
       "id": "pleistocene:hide_mask"
     },
     "title": {
-      "translate": "pleistocene.advancement.one_with_nature"
+      "translate": "pleistocene.advancement.has_all_rawhide_armor"
     }
   },
   "requirements": [

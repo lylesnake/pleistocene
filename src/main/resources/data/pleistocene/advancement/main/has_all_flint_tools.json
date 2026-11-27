@@ -64,7 +64,7 @@
   },
   "display": {
     "description": {
-      "translate": "pleistocene.advancement.fred_flintstone.desc"
+      "translate": "pleistocene.advancement.has_all_flint_tools.desc"
     },
     "frame": "goal",
     "hidden": true,
@@ -73,7 +73,7 @@
       "id": "pleistocene:flint_pickaxe"
     },
     "title": {
-      "translate": "pleistocene.advancement.fred_flintstone"
+      "translate": "pleistocene.advancement.has_all_flint_tools"
     }
   },
   "requirements": [

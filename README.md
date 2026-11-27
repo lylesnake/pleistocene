@@ -13,6 +13,7 @@ Features include:
 * Altered worldgen 
 * New mobs (including the majestic Woolly Mammoth!)
 * Integration with other mods
+* Fur bed - NEW in version 1.1!
 
 > **NOTE**
 > 
@@ -244,7 +245,3 @@ The following features are currently in development and planned for a future rel
 * New dishes 
 * New meats
 * New wild berries, fruits, and veggies to encounter 
-
-### Sleep
-
-* Traveling furs 
